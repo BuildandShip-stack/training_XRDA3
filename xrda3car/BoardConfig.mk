@@ -1,0 +1,6 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (C) 2025 Ankur, XRDA3 project
+
+
+include device/google/cuttlefish/vsoc_x86/BoardConfig.mk
+
